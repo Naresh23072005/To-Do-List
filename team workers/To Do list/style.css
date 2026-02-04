@@ -1,0 +1,55 @@
+body {
+  background: black;
+  font-family: Arial;
+}
+
+.container {
+  width: 400px;
+  margin: 40px auto;
+  background: yellowgreen;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+h1 {
+  text-align: center;
+}
+
+form input,
+form textarea,
+form button {
+  width: 100%;
+  margin: 8px 0;
+  padding: 8px;
+}
+
+button {
+  background: #007bff;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0056b3;
+}
+
+#error {
+  color: red;
+}
+
+.task {
+  background: #eee;
+  margin: 10px 0;
+  padding: 10px;
+  border-radius: 6px;
+}
+
+.task button {
+  margin-right: 5px;
+  background: #dc3545;
+}
+
+.task .edit {
+  background: #28a745;
+}
